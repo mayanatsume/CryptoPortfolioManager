@@ -1,0 +1,9 @@
+tweepy
+python-dotenv
+requests
+mysql-connector-python
+numpy
+scikit-learn
+matplotlib
+textblob
+praw
