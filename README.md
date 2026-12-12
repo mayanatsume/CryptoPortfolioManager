@@ -1,6 +1,7 @@
 Projeto Acadêmico - Simone Silva
 Sobre o Projeto: Gerenciador de Portfólio de Criptomoedas
 Este projeto é um Gerenciador de Portfólio de Criptomoedas que permite acompanhar preços de criptomoedas, calcular lucros ou prejuízos, analisar sentimentos através de notícias e comentários em redes sociais, prever tendências futuras com aprendizado de máquina e gerenciar um portfólio personalizado. Ele utiliza Python e a biblioteca Tkinter para a interface gráfica.
+<img width="1911" height="1144" alt="cryptoportf_img" src="https://github.com/user-attachments/assets/2dcbea12-649e-4119-83f9-b4c92363fcf1" />
 
 🔥 Interface do Projeto
 Tela principal do programa:
